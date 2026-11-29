@@ -2,7 +2,7 @@
 
 A honeycomb "tile map" of all **54 African countries**, built in **Power BI** with the **[Deneb](https://deneb-viz.github.io/)** custom visual (Vega-Lite). Each hexagon is one country and holds a tiny trend line (sparkline) for 2002–2017, its latest value, and how much it changed.
 
-![Africa hex map preview](images/preview_v2.png)
+![Africa hex map preview](preview_v2.png)
 
 > ⚠️ **All data in this repository is dummy data**, generated for demonstration purposes. It does not describe any real indicator. Swap in your own data using the same columns.
 
@@ -27,8 +27,8 @@ Along the way the visual evolved in three steps:
 | **v2 – storytelling** | Data-driven title, biggest-mover callout, change arrows, region outlines, legends, richer tooltips, cross-filtering |
 
 <p>
-  <img src="images/preview_v1_teal.png" width="49%" alt="v1 teal">
-  <img src="images/preview_v1_african_theme.png" width="49%" alt="v1 African theme">
+  <img src="preview_v1_teal.png" width="49%" alt="v1 teal">
+  <img src="preview_v1_african_theme.png" width="49%" alt="v1 African theme">
 </p>
 
 ---
@@ -58,7 +58,7 @@ africa-hex-map/
 │   ├── Africa_hex_map_deneb_template.json               # v1 teal
 │   ├── Africa_hex_map_deneb_template_african_theme.json # v1 African palette
 │   └── Africa_hex_map_deneb_template_v2.json            # v2 full version
-└── images/
+└── 
     ├── preview_v1_teal.png
     ├── preview_v1_african_theme.png
     └── preview_v2.png
