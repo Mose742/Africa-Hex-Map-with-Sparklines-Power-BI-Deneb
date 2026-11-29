@@ -1,0 +1,865 @@
+﻿Column,Row,Year,Total,Abbreviation,Country,Region
+5.5,0,2002,0.018,TN,Tunisia,North
+5.5,0,2003,0.017,TN,Tunisia,North
+5.5,0,2004,0.019,TN,Tunisia,North
+5.5,0,2005,0.018,TN,Tunisia,North
+5.5,0,2006,0.013,TN,Tunisia,North
+5.5,0,2007,0.016,TN,Tunisia,North
+5.5,0,2008,0.018,TN,Tunisia,North
+5.5,0,2009,0.019,TN,Tunisia,North
+5.5,0,2010,0.017,TN,Tunisia,North
+5.5,0,2011,0.015,TN,Tunisia,North
+5.5,0,2012,0.017,TN,Tunisia,North
+5.5,0,2013,0.02,TN,Tunisia,North
+5.5,0,2014,0.018,TN,Tunisia,North
+5.5,0,2015,0.016,TN,Tunisia,North
+5.5,0,2016,0.018,TN,Tunisia,North
+5.5,0,2017,0.014,TN,Tunisia,North
+4,1,2002,0.022,MA,Morocco,North
+4,1,2003,0.017,MA,Morocco,North
+4,1,2004,0.018,MA,Morocco,North
+4,1,2005,0.018,MA,Morocco,North
+4,1,2006,0.018,MA,Morocco,North
+4,1,2007,0.016,MA,Morocco,North
+4,1,2008,0.017,MA,Morocco,North
+4,1,2009,0.012,MA,Morocco,North
+4,1,2010,0.014,MA,Morocco,North
+4,1,2011,0.015,MA,Morocco,North
+4,1,2012,0.013,MA,Morocco,North
+4,1,2013,0.01,MA,Morocco,North
+4,1,2014,0.011,MA,Morocco,North
+4,1,2015,0.008,MA,Morocco,North
+4,1,2016,0.009,MA,Morocco,North
+4,1,2017,0.007,MA,Morocco,North
+5,1,2002,0.017,DZ,Algeria,North
+5,1,2003,0.015,DZ,Algeria,North
+5,1,2004,0.013,DZ,Algeria,North
+5,1,2005,0.015,DZ,Algeria,North
+5,1,2006,0.013,DZ,Algeria,North
+5,1,2007,0.01,DZ,Algeria,North
+5,1,2008,0.013,DZ,Algeria,North
+5,1,2009,0.012,DZ,Algeria,North
+5,1,2010,0.012,DZ,Algeria,North
+5,1,2011,0.013,DZ,Algeria,North
+5,1,2012,0.013,DZ,Algeria,North
+5,1,2013,0.011,DZ,Algeria,North
+5,1,2014,0.014,DZ,Algeria,North
+5,1,2015,0.017,DZ,Algeria,North
+5,1,2016,0.016,DZ,Algeria,North
+5,1,2017,0.016,DZ,Algeria,North
+6,1,2002,0.04,LY,Libya,North
+6,1,2003,0.042,LY,Libya,North
+6,1,2004,0.04,LY,Libya,North
+6,1,2005,0.044,LY,Libya,North
+6,1,2006,0.03,LY,Libya,North
+6,1,2007,0.034,LY,Libya,North
+6,1,2008,0.04,LY,Libya,North
+6,1,2009,0.041,LY,Libya,North
+6,1,2010,0.037,LY,Libya,North
+6,1,2011,0.036,LY,Libya,North
+6,1,2012,0.042,LY,Libya,North
+6,1,2013,0.042,LY,Libya,North
+6,1,2014,0.043,LY,Libya,North
+6,1,2015,0.038,LY,Libya,North
+6,1,2016,0.039,LY,Libya,North
+6,1,2017,0.037,LY,Libya,North
+7,1,2002,0.012,EG,Egypt,North
+7,1,2003,0.013,EG,Egypt,North
+7,1,2004,0.011,EG,Egypt,North
+7,1,2005,0.013,EG,Egypt,North
+7,1,2006,0.013,EG,Egypt,North
+7,1,2007,0.011,EG,Egypt,North
+7,1,2008,0.008,EG,Egypt,North
+7,1,2009,0.01,EG,Egypt,North
+7,1,2010,0.009,EG,Egypt,North
+7,1,2011,0.011,EG,Egypt,North
+7,1,2012,0.009,EG,Egypt,North
+7,1,2013,0.011,EG,Egypt,North
+7,1,2014,0.01,EG,Egypt,North
+7,1,2015,0.013,EG,Egypt,North
+7,1,2016,0.013,EG,Egypt,North
+7,1,2017,0.013,EG,Egypt,North
+3.5,2,2002,0.013,MR,Mauritania,West
+3.5,2,2003,0.012,MR,Mauritania,West
+3.5,2,2004,0.013,MR,Mauritania,West
+3.5,2,2005,0.011,MR,Mauritania,West
+3.5,2,2006,0.013,MR,Mauritania,West
+3.5,2,2007,0.014,MR,Mauritania,West
+3.5,2,2008,0.012,MR,Mauritania,West
+3.5,2,2009,0.012,MR,Mauritania,West
+3.5,2,2010,0.012,MR,Mauritania,West
+3.5,2,2011,0.013,MR,Mauritania,West
+3.5,2,2012,0.013,MR,Mauritania,West
+3.5,2,2013,0.012,MR,Mauritania,West
+3.5,2,2014,0.015,MR,Mauritania,West
+3.5,2,2015,0.013,MR,Mauritania,West
+3.5,2,2016,0.016,MR,Mauritania,West
+3.5,2,2017,0.015,MR,Mauritania,West
+4.5,2,2002,0.022,ML,Mali,West
+4.5,2,2003,0.02,ML,Mali,West
+4.5,2,2004,0.015,ML,Mali,West
+4.5,2,2005,0.017,ML,Mali,West
+4.5,2,2006,0.016,ML,Mali,West
+4.5,2,2007,0.01,ML,Mali,West
+4.5,2,2008,0.011,ML,Mali,West
+4.5,2,2009,0.011,ML,Mali,West
+4.5,2,2010,0.009,ML,Mali,West
+4.5,2,2011,0.011,ML,Mali,West
+4.5,2,2012,0.012,ML,Mali,West
+4.5,2,2013,0.018,ML,Mali,West
+4.5,2,2014,0.014,ML,Mali,West
+4.5,2,2015,0.015,ML,Mali,West
+4.5,2,2016,0.019,ML,Mali,West
+4.5,2,2017,0.022,ML,Mali,West
+5.5,2,2002,0.037,NE,Niger,West
+5.5,2,2003,0.036,NE,Niger,West
+5.5,2,2004,0.045,NE,Niger,West
+5.5,2,2005,0.052,NE,Niger,West
+5.5,2,2006,0.059,NE,Niger,West
+5.5,2,2007,0.063,NE,Niger,West
+5.5,2,2008,0.058,NE,Niger,West
+5.5,2,2009,0.073,NE,Niger,West
+5.5,2,2010,0.061,NE,Niger,West
+5.5,2,2011,0.055,NE,Niger,West
+5.5,2,2012,0.055,NE,Niger,West
+5.5,2,2013,0.049,NE,Niger,West
+5.5,2,2014,0.047,NE,Niger,West
+5.5,2,2015,0.04,NE,Niger,West
+5.5,2,2016,0.041,NE,Niger,West
+5.5,2,2017,0.031,NE,Niger,West
+6.5,2,2002,0.005,TD,Chad,Central
+6.5,2,2003,0.006,TD,Chad,Central
+6.5,2,2004,0.007,TD,Chad,Central
+6.5,2,2005,0.006,TD,Chad,Central
+6.5,2,2006,0.007,TD,Chad,Central
+6.5,2,2007,0.008,TD,Chad,Central
+6.5,2,2008,0.009,TD,Chad,Central
+6.5,2,2009,0.008,TD,Chad,Central
+6.5,2,2010,0.01,TD,Chad,Central
+6.5,2,2011,0.011,TD,Chad,Central
+6.5,2,2012,0.011,TD,Chad,Central
+6.5,2,2013,0.013,TD,Chad,Central
+6.5,2,2014,0.012,TD,Chad,Central
+6.5,2,2015,0.013,TD,Chad,Central
+6.5,2,2016,0.014,TD,Chad,Central
+6.5,2,2017,0.015,TD,Chad,Central
+7.5,2,2002,0.038,SD,Sudan,North
+7.5,2,2003,0.045,SD,Sudan,North
+7.5,2,2004,0.038,SD,Sudan,North
+7.5,2,2005,0.038,SD,Sudan,North
+7.5,2,2006,0.04,SD,Sudan,North
+7.5,2,2007,0.048,SD,Sudan,North
+7.5,2,2008,0.061,SD,Sudan,North
+7.5,2,2009,0.046,SD,Sudan,North
+7.5,2,2010,0.055,SD,Sudan,North
+7.5,2,2011,0.057,SD,Sudan,North
+7.5,2,2012,0.053,SD,Sudan,North
+7.5,2,2013,0.057,SD,Sudan,North
+7.5,2,2014,0.058,SD,Sudan,North
+7.5,2,2015,0.057,SD,Sudan,North
+7.5,2,2016,0.072,SD,Sudan,North
+7.5,2,2017,0.06,SD,Sudan,North
+8.5,2,2002,0.032,ER,Eritrea,East
+8.5,2,2003,0.036,ER,Eritrea,East
+8.5,2,2004,0.04,ER,Eritrea,East
+8.5,2,2005,0.04,ER,Eritrea,East
+8.5,2,2006,0.032,ER,Eritrea,East
+8.5,2,2007,0.033,ER,Eritrea,East
+8.5,2,2008,0.047,ER,Eritrea,East
+8.5,2,2009,0.043,ER,Eritrea,East
+8.5,2,2010,0.046,ER,Eritrea,East
+8.5,2,2011,0.051,ER,Eritrea,East
+8.5,2,2012,0.051,ER,Eritrea,East
+8.5,2,2013,0.044,ER,Eritrea,East
+8.5,2,2014,0.053,ER,Eritrea,East
+8.5,2,2015,0.059,ER,Eritrea,East
+8.5,2,2016,0.06,ER,Eritrea,East
+8.5,2,2017,0.057,ER,Eritrea,East
+9.5,2,2002,0.031,DJ,Djibouti,East
+9.5,2,2003,0.027,DJ,Djibouti,East
+9.5,2,2004,0.035,DJ,Djibouti,East
+9.5,2,2005,0.04,DJ,Djibouti,East
+9.5,2,2006,0.038,DJ,Djibouti,East
+9.5,2,2007,0.042,DJ,Djibouti,East
+9.5,2,2008,0.042,DJ,Djibouti,East
+9.5,2,2009,0.042,DJ,Djibouti,East
+9.5,2,2010,0.046,DJ,Djibouti,East
+9.5,2,2011,0.041,DJ,Djibouti,East
+9.5,2,2012,0.03,DJ,Djibouti,East
+9.5,2,2013,0.028,DJ,Djibouti,East
+9.5,2,2014,0.03,DJ,Djibouti,East
+9.5,2,2015,0.024,DJ,Djibouti,East
+9.5,2,2016,0.02,DJ,Djibouti,East
+9.5,2,2017,0.023,DJ,Djibouti,East
+0,3,2002,0.032,CV,Cabo Verde,West
+0,3,2003,0.029,CV,Cabo Verde,West
+0,3,2004,0.032,CV,Cabo Verde,West
+0,3,2005,0.032,CV,Cabo Verde,West
+0,3,2006,0.028,CV,Cabo Verde,West
+0,3,2007,0.028,CV,Cabo Verde,West
+0,3,2008,0.024,CV,Cabo Verde,West
+0,3,2009,0.024,CV,Cabo Verde,West
+0,3,2010,0.023,CV,Cabo Verde,West
+0,3,2011,0.022,CV,Cabo Verde,West
+0,3,2012,0.025,CV,Cabo Verde,West
+0,3,2013,0.019,CV,Cabo Verde,West
+0,3,2014,0.016,CV,Cabo Verde,West
+0,3,2015,0.015,CV,Cabo Verde,West
+0,3,2016,0.017,CV,Cabo Verde,West
+0,3,2017,0.015,CV,Cabo Verde,West
+2,3,2002,0.012,GM,Gambia,West
+2,3,2003,0.011,GM,Gambia,West
+2,3,2004,0.011,GM,Gambia,West
+2,3,2005,0.012,GM,Gambia,West
+2,3,2006,0.011,GM,Gambia,West
+2,3,2007,0.011,GM,Gambia,West
+2,3,2008,0.011,GM,Gambia,West
+2,3,2009,0.011,GM,Gambia,West
+2,3,2010,0.009,GM,Gambia,West
+2,3,2011,0.009,GM,Gambia,West
+2,3,2012,0.012,GM,Gambia,West
+2,3,2013,0.01,GM,Gambia,West
+2,3,2014,0.012,GM,Gambia,West
+2,3,2015,0.009,GM,Gambia,West
+2,3,2016,0.013,GM,Gambia,West
+2,3,2017,0.011,GM,Gambia,West
+3,3,2002,0.045,SN,Senegal,West
+3,3,2003,0.037,SN,Senegal,West
+3,3,2004,0.039,SN,Senegal,West
+3,3,2005,0.04,SN,Senegal,West
+3,3,2006,0.038,SN,Senegal,West
+3,3,2007,0.033,SN,Senegal,West
+3,3,2008,0.035,SN,Senegal,West
+3,3,2009,0.039,SN,Senegal,West
+3,3,2010,0.033,SN,Senegal,West
+3,3,2011,0.028,SN,Senegal,West
+3,3,2012,0.031,SN,Senegal,West
+3,3,2013,0.029,SN,Senegal,West
+3,3,2014,0.026,SN,Senegal,West
+3,3,2015,0.023,SN,Senegal,West
+3,3,2016,0.023,SN,Senegal,West
+3,3,2017,0.018,SN,Senegal,West
+4,3,2002,0.008,BF,Burkina Faso,West
+4,3,2003,0.009,BF,Burkina Faso,West
+4,3,2004,0.009,BF,Burkina Faso,West
+4,3,2005,0.009,BF,Burkina Faso,West
+4,3,2006,0.011,BF,Burkina Faso,West
+4,3,2007,0.011,BF,Burkina Faso,West
+4,3,2008,0.01,BF,Burkina Faso,West
+4,3,2009,0.013,BF,Burkina Faso,West
+4,3,2010,0.012,BF,Burkina Faso,West
+4,3,2011,0.012,BF,Burkina Faso,West
+4,3,2012,0.013,BF,Burkina Faso,West
+4,3,2013,0.011,BF,Burkina Faso,West
+4,3,2014,0.014,BF,Burkina Faso,West
+4,3,2015,0.012,BF,Burkina Faso,West
+4,3,2016,0.015,BF,Burkina Faso,West
+4,3,2017,0.015,BF,Burkina Faso,West
+5,3,2002,0.038,BJ,Benin,West
+5,3,2003,0.039,BJ,Benin,West
+5,3,2004,0.04,BJ,Benin,West
+5,3,2005,0.043,BJ,Benin,West
+5,3,2006,0.041,BJ,Benin,West
+5,3,2007,0.032,BJ,Benin,West
+5,3,2008,0.034,BJ,Benin,West
+5,3,2009,0.031,BJ,Benin,West
+5,3,2010,0.032,BJ,Benin,West
+5,3,2011,0.035,BJ,Benin,West
+5,3,2012,0.031,BJ,Benin,West
+5,3,2013,0.025,BJ,Benin,West
+5,3,2014,0.029,BJ,Benin,West
+5,3,2015,0.026,BJ,Benin,West
+5,3,2016,0.028,BJ,Benin,West
+5,3,2017,0.027,BJ,Benin,West
+6,3,2002,0.014,NG,Nigeria,West
+6,3,2003,0.015,NG,Nigeria,West
+6,3,2004,0.024,NG,Nigeria,West
+6,3,2005,0.027,NG,Nigeria,West
+6,3,2006,0.024,NG,Nigeria,West
+6,3,2007,0.023,NG,Nigeria,West
+6,3,2008,0.034,NG,Nigeria,West
+6,3,2009,0.033,NG,Nigeria,West
+6,3,2010,0.031,NG,Nigeria,West
+6,3,2011,0.034,NG,Nigeria,West
+6,3,2012,0.036,NG,Nigeria,West
+6,3,2013,0.034,NG,Nigeria,West
+6,3,2014,0.044,NG,Nigeria,West
+6,3,2015,0.048,NG,Nigeria,West
+6,3,2016,0.048,NG,Nigeria,West
+6,3,2017,0.049,NG,Nigeria,West
+7,3,2002,0.072,CF,Central African Republic,Central
+7,3,2003,0.062,CF,Central African Republic,Central
+7,3,2004,0.073,CF,Central African Republic,Central
+7,3,2005,0.054,CF,Central African Republic,Central
+7,3,2006,0.063,CF,Central African Republic,Central
+7,3,2007,0.054,CF,Central African Republic,Central
+7,3,2008,0.058,CF,Central African Republic,Central
+7,3,2009,0.061,CF,Central African Republic,Central
+7,3,2010,0.043,CF,Central African Republic,Central
+7,3,2011,0.048,CF,Central African Republic,Central
+7,3,2012,0.043,CF,Central African Republic,Central
+7,3,2013,0.038,CF,Central African Republic,Central
+7,3,2014,0.055,CF,Central African Republic,Central
+7,3,2015,0.041,CF,Central African Republic,Central
+7,3,2016,0.041,CF,Central African Republic,Central
+7,3,2017,0.03,CF,Central African Republic,Central
+8,3,2002,0.013,SS,South Sudan,East
+8,3,2003,0.019,SS,South Sudan,East
+8,3,2004,0.024,SS,South Sudan,East
+8,3,2005,0.019,SS,South Sudan,East
+8,3,2006,0.022,SS,South Sudan,East
+8,3,2007,0.025,SS,South Sudan,East
+8,3,2008,0.028,SS,South Sudan,East
+8,3,2009,0.024,SS,South Sudan,East
+8,3,2010,0.022,SS,South Sudan,East
+8,3,2011,0.024,SS,South Sudan,East
+8,3,2012,0.027,SS,South Sudan,East
+8,3,2013,0.029,SS,South Sudan,East
+8,3,2014,0.032,SS,South Sudan,East
+8,3,2015,0.033,SS,South Sudan,East
+8,3,2016,0.033,SS,South Sudan,East
+8,3,2017,0.036,SS,South Sudan,East
+9,3,2002,0.03,ET,Ethiopia,East
+9,3,2003,0.033,ET,Ethiopia,East
+9,3,2004,0.035,ET,Ethiopia,East
+9,3,2005,0.029,ET,Ethiopia,East
+9,3,2006,0.032,ET,Ethiopia,East
+9,3,2007,0.031,ET,Ethiopia,East
+9,3,2008,0.034,ET,Ethiopia,East
+9,3,2009,0.032,ET,Ethiopia,East
+9,3,2010,0.029,ET,Ethiopia,East
+9,3,2011,0.033,ET,Ethiopia,East
+9,3,2012,0.033,ET,Ethiopia,East
+9,3,2013,0.033,ET,Ethiopia,East
+9,3,2014,0.032,ET,Ethiopia,East
+9,3,2015,0.03,ET,Ethiopia,East
+9,3,2016,0.031,ET,Ethiopia,East
+9,3,2017,0.033,ET,Ethiopia,East
+2.5,4,2002,0.051,GW,Guinea-Bissau,West
+2.5,4,2003,0.048,GW,Guinea-Bissau,West
+2.5,4,2004,0.046,GW,Guinea-Bissau,West
+2.5,4,2005,0.036,GW,Guinea-Bissau,West
+2.5,4,2006,0.041,GW,Guinea-Bissau,West
+2.5,4,2007,0.032,GW,Guinea-Bissau,West
+2.5,4,2008,0.031,GW,Guinea-Bissau,West
+2.5,4,2009,0.02,GW,Guinea-Bissau,West
+2.5,4,2010,0.025,GW,Guinea-Bissau,West
+2.5,4,2011,0.033,GW,Guinea-Bissau,West
+2.5,4,2012,0.042,GW,Guinea-Bissau,West
+2.5,4,2013,0.032,GW,Guinea-Bissau,West
+2.5,4,2014,0.036,GW,Guinea-Bissau,West
+2.5,4,2015,0.038,GW,Guinea-Bissau,West
+2.5,4,2016,0.046,GW,Guinea-Bissau,West
+2.5,4,2017,0.048,GW,Guinea-Bissau,West
+3.5,4,2002,0.044,GN,Guinea,West
+3.5,4,2003,0.049,GN,Guinea,West
+3.5,4,2004,0.046,GN,Guinea,West
+3.5,4,2005,0.037,GN,Guinea,West
+3.5,4,2006,0.038,GN,Guinea,West
+3.5,4,2007,0.031,GN,Guinea,West
+3.5,4,2008,0.034,GN,Guinea,West
+3.5,4,2009,0.032,GN,Guinea,West
+3.5,4,2010,0.029,GN,Guinea,West
+3.5,4,2011,0.032,GN,Guinea,West
+3.5,4,2012,0.025,GN,Guinea,West
+3.5,4,2013,0.026,GN,Guinea,West
+3.5,4,2014,0.024,GN,Guinea,West
+3.5,4,2015,0.02,GN,Guinea,West
+3.5,4,2016,0.019,GN,Guinea,West
+3.5,4,2017,0.014,GN,Guinea,West
+4.5,4,2002,0.012,GH,Ghana,West
+4.5,4,2003,0.013,GH,Ghana,West
+4.5,4,2004,0.011,GH,Ghana,West
+4.5,4,2005,0.012,GH,Ghana,West
+4.5,4,2006,0.017,GH,Ghana,West
+4.5,4,2007,0.016,GH,Ghana,West
+4.5,4,2008,0.018,GH,Ghana,West
+4.5,4,2009,0.018,GH,Ghana,West
+4.5,4,2010,0.023,GH,Ghana,West
+4.5,4,2011,0.021,GH,Ghana,West
+4.5,4,2012,0.025,GH,Ghana,West
+4.5,4,2013,0.024,GH,Ghana,West
+4.5,4,2014,0.026,GH,Ghana,West
+4.5,4,2015,0.027,GH,Ghana,West
+4.5,4,2016,0.028,GH,Ghana,West
+4.5,4,2017,0.03,GH,Ghana,West
+5.5,4,2002,0.029,TG,Togo,West
+5.5,4,2003,0.024,TG,Togo,West
+5.5,4,2004,0.025,TG,Togo,West
+5.5,4,2005,0.026,TG,Togo,West
+5.5,4,2006,0.032,TG,Togo,West
+5.5,4,2007,0.031,TG,Togo,West
+5.5,4,2008,0.027,TG,Togo,West
+5.5,4,2009,0.033,TG,Togo,West
+5.5,4,2010,0.04,TG,Togo,West
+5.5,4,2011,0.032,TG,Togo,West
+5.5,4,2012,0.041,TG,Togo,West
+5.5,4,2013,0.041,TG,Togo,West
+5.5,4,2014,0.039,TG,Togo,West
+5.5,4,2015,0.045,TG,Togo,West
+5.5,4,2016,0.046,TG,Togo,West
+5.5,4,2017,0.04,TG,Togo,West
+6.5,4,2002,0.01,CM,Cameroon,Central
+6.5,4,2003,0.01,CM,Cameroon,Central
+6.5,4,2004,0.01,CM,Cameroon,Central
+6.5,4,2005,0.01,CM,Cameroon,Central
+6.5,4,2006,0.012,CM,Cameroon,Central
+6.5,4,2007,0.011,CM,Cameroon,Central
+6.5,4,2008,0.012,CM,Cameroon,Central
+6.5,4,2009,0.014,CM,Cameroon,Central
+6.5,4,2010,0.013,CM,Cameroon,Central
+6.5,4,2011,0.014,CM,Cameroon,Central
+6.5,4,2012,0.016,CM,Cameroon,Central
+6.5,4,2013,0.017,CM,Cameroon,Central
+6.5,4,2014,0.015,CM,Cameroon,Central
+6.5,4,2015,0.018,CM,Cameroon,Central
+6.5,4,2016,0.018,CM,Cameroon,Central
+6.5,4,2017,0.019,CM,Cameroon,Central
+7.5,4,2002,0.018,CD,DR Congo,Central
+7.5,4,2003,0.019,CD,DR Congo,Central
+7.5,4,2004,0.019,CD,DR Congo,Central
+7.5,4,2005,0.018,CD,DR Congo,Central
+7.5,4,2006,0.02,CD,DR Congo,Central
+7.5,4,2007,0.013,CD,DR Congo,Central
+7.5,4,2008,0.016,CD,DR Congo,Central
+7.5,4,2009,0.015,CD,DR Congo,Central
+7.5,4,2010,0.013,CD,DR Congo,Central
+7.5,4,2011,0.014,CD,DR Congo,Central
+7.5,4,2012,0.016,CD,DR Congo,Central
+7.5,4,2013,0.014,CD,DR Congo,Central
+7.5,4,2014,0.013,CD,DR Congo,Central
+7.5,4,2015,0.011,CD,DR Congo,Central
+7.5,4,2016,0.01,CD,DR Congo,Central
+7.5,4,2017,0.009,CD,DR Congo,Central
+8.5,4,2002,0.049,UG,Uganda,East
+8.5,4,2003,0.046,UG,Uganda,East
+8.5,4,2004,0.054,UG,Uganda,East
+8.5,4,2005,0.046,UG,Uganda,East
+8.5,4,2006,0.049,UG,Uganda,East
+8.5,4,2007,0.037,UG,Uganda,East
+8.5,4,2008,0.044,UG,Uganda,East
+8.5,4,2009,0.042,UG,Uganda,East
+8.5,4,2010,0.033,UG,Uganda,East
+8.5,4,2011,0.04,UG,Uganda,East
+8.5,4,2012,0.032,UG,Uganda,East
+8.5,4,2013,0.025,UG,Uganda,East
+8.5,4,2014,0.031,UG,Uganda,East
+8.5,4,2015,0.031,UG,Uganda,East
+8.5,4,2016,0.023,UG,Uganda,East
+8.5,4,2017,0.021,UG,Uganda,East
+9.5,4,2002,0.026,KE,Kenya,East
+9.5,4,2003,0.033,KE,Kenya,East
+9.5,4,2004,0.029,KE,Kenya,East
+9.5,4,2005,0.037,KE,Kenya,East
+9.5,4,2006,0.032,KE,Kenya,East
+9.5,4,2007,0.036,KE,Kenya,East
+9.5,4,2008,0.043,KE,Kenya,East
+9.5,4,2009,0.039,KE,Kenya,East
+9.5,4,2010,0.04,KE,Kenya,East
+9.5,4,2011,0.037,KE,Kenya,East
+9.5,4,2012,0.032,KE,Kenya,East
+9.5,4,2013,0.029,KE,Kenya,East
+9.5,4,2014,0.029,KE,Kenya,East
+9.5,4,2015,0.033,KE,Kenya,East
+9.5,4,2016,0.029,KE,Kenya,East
+9.5,4,2017,0.027,KE,Kenya,East
+10.5,4,2002,0.048,SO,Somalia,East
+10.5,4,2003,0.049,SO,Somalia,East
+10.5,4,2004,0.049,SO,Somalia,East
+10.5,4,2005,0.041,SO,Somalia,East
+10.5,4,2006,0.047,SO,Somalia,East
+10.5,4,2007,0.038,SO,Somalia,East
+10.5,4,2008,0.038,SO,Somalia,East
+10.5,4,2009,0.035,SO,Somalia,East
+10.5,4,2010,0.034,SO,Somalia,East
+10.5,4,2011,0.029,SO,Somalia,East
+10.5,4,2012,0.037,SO,Somalia,East
+10.5,4,2013,0.028,SO,Somalia,East
+10.5,4,2014,0.026,SO,Somalia,East
+10.5,4,2015,0.03,SO,Somalia,East
+10.5,4,2016,0.017,SO,Somalia,East
+10.5,4,2017,0.022,SO,Somalia,East
+12.5,4,2002,0.028,SC,Seychelles,East
+12.5,4,2003,0.039,SC,Seychelles,East
+12.5,4,2004,0.043,SC,Seychelles,East
+12.5,4,2005,0.043,SC,Seychelles,East
+12.5,4,2006,0.056,SC,Seychelles,East
+12.5,4,2007,0.044,SC,Seychelles,East
+12.5,4,2008,0.047,SC,Seychelles,East
+12.5,4,2009,0.061,SC,Seychelles,East
+12.5,4,2010,0.049,SC,Seychelles,East
+12.5,4,2011,0.059,SC,Seychelles,East
+12.5,4,2012,0.065,SC,Seychelles,East
+12.5,4,2013,0.058,SC,Seychelles,East
+12.5,4,2014,0.069,SC,Seychelles,East
+12.5,4,2015,0.07,SC,Seychelles,East
+12.5,4,2016,0.07,SC,Seychelles,East
+12.5,4,2017,0.072,SC,Seychelles,East
+2,5,2002,0.058,SL,Sierra Leone,West
+2,5,2003,0.061,SL,Sierra Leone,West
+2,5,2004,0.051,SL,Sierra Leone,West
+2,5,2005,0.046,SL,Sierra Leone,West
+2,5,2006,0.044,SL,Sierra Leone,West
+2,5,2007,0.03,SL,Sierra Leone,West
+2,5,2008,0.033,SL,Sierra Leone,West
+2,5,2009,0.019,SL,Sierra Leone,West
+2,5,2010,0.026,SL,Sierra Leone,West
+2,5,2011,0.033,SL,Sierra Leone,West
+2,5,2012,0.037,SL,Sierra Leone,West
+2,5,2013,0.043,SL,Sierra Leone,West
+2,5,2014,0.05,SL,Sierra Leone,West
+2,5,2015,0.051,SL,Sierra Leone,West
+2,5,2016,0.061,SL,Sierra Leone,West
+2,5,2017,0.063,SL,Sierra Leone,West
+3,5,2002,0.017,LR,Liberia,West
+3,5,2003,0.018,LR,Liberia,West
+3,5,2004,0.021,LR,Liberia,West
+3,5,2005,0.026,LR,Liberia,West
+3,5,2006,0.024,LR,Liberia,West
+3,5,2007,0.024,LR,Liberia,West
+3,5,2008,0.024,LR,Liberia,West
+3,5,2009,0.029,LR,Liberia,West
+3,5,2010,0.031,LR,Liberia,West
+3,5,2011,0.034,LR,Liberia,West
+3,5,2012,0.039,LR,Liberia,West
+3,5,2013,0.038,LR,Liberia,West
+3,5,2014,0.043,LR,Liberia,West
+3,5,2015,0.041,LR,Liberia,West
+3,5,2016,0.045,LR,Liberia,West
+3,5,2017,0.051,LR,Liberia,West
+4,5,2002,0.027,CI,Côte d'Ivoire,West
+4,5,2003,0.04,CI,Côte d'Ivoire,West
+4,5,2004,0.041,CI,Côte d'Ivoire,West
+4,5,2005,0.031,CI,Côte d'Ivoire,West
+4,5,2006,0.032,CI,Côte d'Ivoire,West
+4,5,2007,0.036,CI,Côte d'Ivoire,West
+4,5,2008,0.035,CI,Côte d'Ivoire,West
+4,5,2009,0.036,CI,Côte d'Ivoire,West
+4,5,2010,0.032,CI,Côte d'Ivoire,West
+4,5,2011,0.03,CI,Côte d'Ivoire,West
+4,5,2012,0.034,CI,Côte d'Ivoire,West
+4,5,2013,0.036,CI,Côte d'Ivoire,West
+4,5,2014,0.037,CI,Côte d'Ivoire,West
+4,5,2015,0.037,CI,Côte d'Ivoire,West
+4,5,2016,0.031,CI,Côte d'Ivoire,West
+4,5,2017,0.038,CI,Côte d'Ivoire,West
+6,5,2002,0.039,GQ,Equatorial Guinea,Central
+6,5,2003,0.044,GQ,Equatorial Guinea,Central
+6,5,2004,0.048,GQ,Equatorial Guinea,Central
+6,5,2005,0.057,GQ,Equatorial Guinea,Central
+6,5,2006,0.044,GQ,Equatorial Guinea,Central
+6,5,2007,0.047,GQ,Equatorial Guinea,Central
+6,5,2008,0.052,GQ,Equatorial Guinea,Central
+6,5,2009,0.04,GQ,Equatorial Guinea,Central
+6,5,2010,0.046,GQ,Equatorial Guinea,Central
+6,5,2011,0.047,GQ,Equatorial Guinea,Central
+6,5,2012,0.055,GQ,Equatorial Guinea,Central
+6,5,2013,0.048,GQ,Equatorial Guinea,Central
+6,5,2014,0.053,GQ,Equatorial Guinea,Central
+6,5,2015,0.052,GQ,Equatorial Guinea,Central
+6,5,2016,0.05,GQ,Equatorial Guinea,Central
+6,5,2017,0.051,GQ,Equatorial Guinea,Central
+7,5,2002,0.051,GA,Gabon,Central
+7,5,2003,0.055,GA,Gabon,Central
+7,5,2004,0.044,GA,Gabon,Central
+7,5,2005,0.047,GA,Gabon,Central
+7,5,2006,0.046,GA,Gabon,Central
+7,5,2007,0.039,GA,Gabon,Central
+7,5,2008,0.029,GA,Gabon,Central
+7,5,2009,0.037,GA,Gabon,Central
+7,5,2010,0.024,GA,Gabon,Central
+7,5,2011,0.034,GA,Gabon,Central
+7,5,2012,0.041,GA,Gabon,Central
+7,5,2013,0.043,GA,Gabon,Central
+7,5,2014,0.045,GA,Gabon,Central
+7,5,2015,0.049,GA,Gabon,Central
+7,5,2016,0.054,GA,Gabon,Central
+7,5,2017,0.059,GA,Gabon,Central
+8,5,2002,0.029,CG,Congo,Central
+8,5,2003,0.027,CG,Congo,Central
+8,5,2004,0.035,CG,Congo,Central
+8,5,2005,0.031,CG,Congo,Central
+8,5,2006,0.029,CG,Congo,Central
+8,5,2007,0.029,CG,Congo,Central
+8,5,2008,0.028,CG,Congo,Central
+8,5,2009,0.03,CG,Congo,Central
+8,5,2010,0.032,CG,Congo,Central
+8,5,2011,0.029,CG,Congo,Central
+8,5,2012,0.031,CG,Congo,Central
+8,5,2013,0.03,CG,Congo,Central
+8,5,2014,0.028,CG,Congo,Central
+8,5,2015,0.029,CG,Congo,Central
+8,5,2016,0.034,CG,Congo,Central
+8,5,2017,0.024,CG,Congo,Central
+9,5,2002,0.011,RW,Rwanda,East
+9,5,2003,0.013,RW,Rwanda,East
+9,5,2004,0.015,RW,Rwanda,East
+9,5,2005,0.013,RW,Rwanda,East
+9,5,2006,0.016,RW,Rwanda,East
+9,5,2007,0.017,RW,Rwanda,East
+9,5,2008,0.019,RW,Rwanda,East
+9,5,2009,0.018,RW,Rwanda,East
+9,5,2010,0.018,RW,Rwanda,East
+9,5,2011,0.022,RW,Rwanda,East
+9,5,2012,0.02,RW,Rwanda,East
+9,5,2013,0.022,RW,Rwanda,East
+9,5,2014,0.024,RW,Rwanda,East
+9,5,2015,0.027,RW,Rwanda,East
+9,5,2016,0.024,RW,Rwanda,East
+9,5,2017,0.023,RW,Rwanda,East
+10,5,2002,0.043,TZ,Tanzania,East
+10,5,2003,0.041,TZ,Tanzania,East
+10,5,2004,0.041,TZ,Tanzania,East
+10,5,2005,0.04,TZ,Tanzania,East
+10,5,2006,0.037,TZ,Tanzania,East
+10,5,2007,0.03,TZ,Tanzania,East
+10,5,2008,0.034,TZ,Tanzania,East
+10,5,2009,0.034,TZ,Tanzania,East
+10,5,2010,0.028,TZ,Tanzania,East
+10,5,2011,0.037,TZ,Tanzania,East
+10,5,2012,0.038,TZ,Tanzania,East
+10,5,2013,0.048,TZ,Tanzania,East
+10,5,2014,0.038,TZ,Tanzania,East
+10,5,2015,0.038,TZ,Tanzania,East
+10,5,2016,0.041,TZ,Tanzania,East
+10,5,2017,0.044,TZ,Tanzania,East
+7.5,6,2002,0.024,AO,Angola,Central
+7.5,6,2003,0.026,AO,Angola,Central
+7.5,6,2004,0.027,AO,Angola,Central
+7.5,6,2005,0.024,AO,Angola,Central
+7.5,6,2006,0.026,AO,Angola,Central
+7.5,6,2007,0.026,AO,Angola,Central
+7.5,6,2008,0.021,AO,Angola,Central
+7.5,6,2009,0.02,AO,Angola,Central
+7.5,6,2010,0.027,AO,Angola,Central
+7.5,6,2011,0.022,AO,Angola,Central
+7.5,6,2012,0.017,AO,Angola,Central
+7.5,6,2013,0.023,AO,Angola,Central
+7.5,6,2014,0.027,AO,Angola,Central
+7.5,6,2015,0.022,AO,Angola,Central
+7.5,6,2016,0.02,AO,Angola,Central
+7.5,6,2017,0.025,AO,Angola,Central
+8.5,6,2002,0.043,ZM,Zambia,East
+8.5,6,2003,0.039,ZM,Zambia,East
+8.5,6,2004,0.043,ZM,Zambia,East
+8.5,6,2005,0.052,ZM,Zambia,East
+8.5,6,2006,0.064,ZM,Zambia,East
+8.5,6,2007,0.064,ZM,Zambia,East
+8.5,6,2008,0.073,ZM,Zambia,East
+8.5,6,2009,0.074,ZM,Zambia,East
+8.5,6,2010,0.07,ZM,Zambia,East
+8.5,6,2011,0.06,ZM,Zambia,East
+8.5,6,2012,0.048,ZM,Zambia,East
+8.5,6,2013,0.047,ZM,Zambia,East
+8.5,6,2014,0.043,ZM,Zambia,East
+8.5,6,2015,0.033,ZM,Zambia,East
+8.5,6,2016,0.035,ZM,Zambia,East
+8.5,6,2017,0.032,ZM,Zambia,East
+9.5,6,2002,0.025,BI,Burundi,East
+9.5,6,2003,0.018,BI,Burundi,East
+9.5,6,2004,0.021,BI,Burundi,East
+9.5,6,2005,0.022,BI,Burundi,East
+9.5,6,2006,0.02,BI,Burundi,East
+9.5,6,2007,0.019,BI,Burundi,East
+9.5,6,2008,0.02,BI,Burundi,East
+9.5,6,2009,0.016,BI,Burundi,East
+9.5,6,2010,0.014,BI,Burundi,East
+9.5,6,2011,0.014,BI,Burundi,East
+9.5,6,2012,0.012,BI,Burundi,East
+9.5,6,2013,0.015,BI,Burundi,East
+9.5,6,2014,0.01,BI,Burundi,East
+9.5,6,2015,0.008,BI,Burundi,East
+9.5,6,2016,0.008,BI,Burundi,East
+9.5,6,2017,0.009,BI,Burundi,East
+10.5,6,2002,0.021,MW,Malawi,East
+10.5,6,2003,0.024,MW,Malawi,East
+10.5,6,2004,0.024,MW,Malawi,East
+10.5,6,2005,0.028,MW,Malawi,East
+10.5,6,2006,0.028,MW,Malawi,East
+10.5,6,2007,0.029,MW,Malawi,East
+10.5,6,2008,0.031,MW,Malawi,East
+10.5,6,2009,0.038,MW,Malawi,East
+10.5,6,2010,0.033,MW,Malawi,East
+10.5,6,2011,0.03,MW,Malawi,East
+10.5,6,2012,0.028,MW,Malawi,East
+10.5,6,2013,0.029,MW,Malawi,East
+10.5,6,2014,0.026,MW,Malawi,East
+10.5,6,2015,0.029,MW,Malawi,East
+10.5,6,2016,0.019,MW,Malawi,East
+10.5,6,2017,0.018,MW,Malawi,East
+12.5,6,2002,0.038,KM,Comoros,East
+12.5,6,2003,0.038,KM,Comoros,East
+12.5,6,2004,0.041,KM,Comoros,East
+12.5,6,2005,0.034,KM,Comoros,East
+12.5,6,2006,0.034,KM,Comoros,East
+12.5,6,2007,0.031,KM,Comoros,East
+12.5,6,2008,0.029,KM,Comoros,East
+12.5,6,2009,0.03,KM,Comoros,East
+12.5,6,2010,0.025,KM,Comoros,East
+12.5,6,2011,0.026,KM,Comoros,East
+12.5,6,2012,0.027,KM,Comoros,East
+12.5,6,2013,0.026,KM,Comoros,East
+12.5,6,2014,0.027,KM,Comoros,East
+12.5,6,2015,0.022,KM,Comoros,East
+12.5,6,2016,0.021,KM,Comoros,East
+12.5,6,2017,0.016,KM,Comoros,East
+5,7,2002,0.04,ST,São Tomé and Príncipe,Central
+5,7,2003,0.041,ST,São Tomé and Príncipe,Central
+5,7,2004,0.038,ST,São Tomé and Príncipe,Central
+5,7,2005,0.035,ST,São Tomé and Príncipe,Central
+5,7,2006,0.034,ST,São Tomé and Príncipe,Central
+5,7,2007,0.035,ST,São Tomé and Príncipe,Central
+5,7,2008,0.037,ST,São Tomé and Príncipe,Central
+5,7,2009,0.028,ST,São Tomé and Príncipe,Central
+5,7,2010,0.028,ST,São Tomé and Príncipe,Central
+5,7,2011,0.029,ST,São Tomé and Príncipe,Central
+5,7,2012,0.03,ST,São Tomé and Príncipe,Central
+5,7,2013,0.033,ST,São Tomé and Príncipe,Central
+5,7,2014,0.034,ST,São Tomé and Príncipe,Central
+5,7,2015,0.036,ST,São Tomé and Príncipe,Central
+5,7,2016,0.043,ST,São Tomé and Príncipe,Central
+5,7,2017,0.05,ST,São Tomé and Príncipe,Central
+7,7,2002,0.017,NA,Namibia,Southern
+7,7,2003,0.015,NA,Namibia,Southern
+7,7,2004,0.015,NA,Namibia,Southern
+7,7,2005,0.015,NA,Namibia,Southern
+7,7,2006,0.015,NA,Namibia,Southern
+7,7,2007,0.015,NA,Namibia,Southern
+7,7,2008,0.014,NA,Namibia,Southern
+7,7,2009,0.014,NA,Namibia,Southern
+7,7,2010,0.013,NA,Namibia,Southern
+7,7,2011,0.014,NA,Namibia,Southern
+7,7,2012,0.015,NA,Namibia,Southern
+7,7,2013,0.013,NA,Namibia,Southern
+7,7,2014,0.012,NA,Namibia,Southern
+7,7,2015,0.015,NA,Namibia,Southern
+7,7,2016,0.014,NA,Namibia,Southern
+7,7,2017,0.014,NA,Namibia,Southern
+8,7,2002,0.037,BW,Botswana,Southern
+8,7,2003,0.037,BW,Botswana,Southern
+8,7,2004,0.034,BW,Botswana,Southern
+8,7,2005,0.031,BW,Botswana,Southern
+8,7,2006,0.029,BW,Botswana,Southern
+8,7,2007,0.023,BW,Botswana,Southern
+8,7,2008,0.017,BW,Botswana,Southern
+8,7,2009,0.022,BW,Botswana,Southern
+8,7,2010,0.023,BW,Botswana,Southern
+8,7,2011,0.023,BW,Botswana,Southern
+8,7,2012,0.03,BW,Botswana,Southern
+8,7,2013,0.024,BW,Botswana,Southern
+8,7,2014,0.029,BW,Botswana,Southern
+8,7,2015,0.035,BW,Botswana,Southern
+8,7,2016,0.029,BW,Botswana,Southern
+8,7,2017,0.038,BW,Botswana,Southern
+9,7,2002,0.044,ZW,Zimbabwe,East
+9,7,2003,0.04,ZW,Zimbabwe,East
+9,7,2004,0.041,ZW,Zimbabwe,East
+9,7,2005,0.035,ZW,Zimbabwe,East
+9,7,2006,0.046,ZW,Zimbabwe,East
+9,7,2007,0.035,ZW,Zimbabwe,East
+9,7,2008,0.044,ZW,Zimbabwe,East
+9,7,2009,0.039,ZW,Zimbabwe,East
+9,7,2010,0.036,ZW,Zimbabwe,East
+9,7,2011,0.043,ZW,Zimbabwe,East
+9,7,2012,0.039,ZW,Zimbabwe,East
+9,7,2013,0.042,ZW,Zimbabwe,East
+9,7,2014,0.035,ZW,Zimbabwe,East
+9,7,2015,0.039,ZW,Zimbabwe,East
+9,7,2016,0.039,ZW,Zimbabwe,East
+9,7,2017,0.037,ZW,Zimbabwe,East
+10,7,2002,0.022,MZ,Mozambique,East
+10,7,2003,0.031,MZ,Mozambique,East
+10,7,2004,0.026,MZ,Mozambique,East
+10,7,2005,0.034,MZ,Mozambique,East
+10,7,2006,0.033,MZ,Mozambique,East
+10,7,2007,0.039,MZ,Mozambique,East
+10,7,2008,0.031,MZ,Mozambique,East
+10,7,2009,0.045,MZ,Mozambique,East
+10,7,2010,0.042,MZ,Mozambique,East
+10,7,2011,0.045,MZ,Mozambique,East
+10,7,2012,0.052,MZ,Mozambique,East
+10,7,2013,0.041,MZ,Mozambique,East
+10,7,2014,0.046,MZ,Mozambique,East
+10,7,2015,0.058,MZ,Mozambique,East
+10,7,2016,0.059,MZ,Mozambique,East
+10,7,2017,0.065,MZ,Mozambique,East
+12,7,2002,0.021,MG,Madagascar,East
+12,7,2003,0.023,MG,Madagascar,East
+12,7,2004,0.025,MG,Madagascar,East
+12,7,2005,0.026,MG,Madagascar,East
+12,7,2006,0.031,MG,Madagascar,East
+12,7,2007,0.03,MG,Madagascar,East
+12,7,2008,0.037,MG,Madagascar,East
+12,7,2009,0.033,MG,Madagascar,East
+12,7,2010,0.034,MG,Madagascar,East
+12,7,2011,0.03,MG,Madagascar,East
+12,7,2012,0.03,MG,Madagascar,East
+12,7,2013,0.028,MG,Madagascar,East
+12,7,2014,0.025,MG,Madagascar,East
+12,7,2015,0.021,MG,Madagascar,East
+12,7,2016,0.021,MG,Madagascar,East
+12,7,2017,0.019,MG,Madagascar,East
+8.5,8,2002,0.01,ZA,South Africa,Southern
+8.5,8,2003,0.01,ZA,South Africa,Southern
+8.5,8,2004,0.011,ZA,South Africa,Southern
+8.5,8,2005,0.012,ZA,South Africa,Southern
+8.5,8,2006,0.014,ZA,South Africa,Southern
+8.5,8,2007,0.012,ZA,South Africa,Southern
+8.5,8,2008,0.013,ZA,South Africa,Southern
+8.5,8,2009,0.013,ZA,South Africa,Southern
+8.5,8,2010,0.015,ZA,South Africa,Southern
+8.5,8,2011,0.016,ZA,South Africa,Southern
+8.5,8,2012,0.015,ZA,South Africa,Southern
+8.5,8,2013,0.014,ZA,South Africa,Southern
+8.5,8,2014,0.015,ZA,South Africa,Southern
+8.5,8,2015,0.017,ZA,South Africa,Southern
+8.5,8,2016,0.016,ZA,South Africa,Southern
+8.5,8,2017,0.018,ZA,South Africa,Southern
+9.5,8,2002,0.031,SZ,Eswatini,Southern
+9.5,8,2003,0.04,SZ,Eswatini,Southern
+9.5,8,2004,0.043,SZ,Eswatini,Southern
+9.5,8,2005,0.043,SZ,Eswatini,Southern
+9.5,8,2006,0.053,SZ,Eswatini,Southern
+9.5,8,2007,0.047,SZ,Eswatini,Southern
+9.5,8,2008,0.057,SZ,Eswatini,Southern
+9.5,8,2009,0.054,SZ,Eswatini,Southern
+9.5,8,2010,0.054,SZ,Eswatini,Southern
+9.5,8,2011,0.059,SZ,Eswatini,Southern
+9.5,8,2012,0.052,SZ,Eswatini,Southern
+9.5,8,2013,0.05,SZ,Eswatini,Southern
+9.5,8,2014,0.04,SZ,Eswatini,Southern
+9.5,8,2015,0.039,SZ,Eswatini,Southern
+9.5,8,2016,0.034,SZ,Eswatini,Southern
+9.5,8,2017,0.039,SZ,Eswatini,Southern
+13.5,8,2002,0.038,MU,Mauritius,East
+13.5,8,2003,0.041,MU,Mauritius,East
+13.5,8,2004,0.043,MU,Mauritius,East
+13.5,8,2005,0.042,MU,Mauritius,East
+13.5,8,2006,0.043,MU,Mauritius,East
+13.5,8,2007,0.053,MU,Mauritius,East
+13.5,8,2008,0.042,MU,Mauritius,East
+13.5,8,2009,0.054,MU,Mauritius,East
+13.5,8,2010,0.04,MU,Mauritius,East
+13.5,8,2011,0.05,MU,Mauritius,East
+13.5,8,2012,0.054,MU,Mauritius,East
+13.5,8,2013,0.056,MU,Mauritius,East
+13.5,8,2014,0.056,MU,Mauritius,East
+13.5,8,2015,0.054,MU,Mauritius,East
+13.5,8,2016,0.062,MU,Mauritius,East
+13.5,8,2017,0.058,MU,Mauritius,East
+8,9,2002,0.009,LS,Lesotho,Southern
+8,9,2003,0.009,LS,Lesotho,Southern
+8,9,2004,0.01,LS,Lesotho,Southern
+8,9,2005,0.009,LS,Lesotho,Southern
+8,9,2006,0.01,LS,Lesotho,Southern
+8,9,2007,0.009,LS,Lesotho,Southern
+8,9,2008,0.009,LS,Lesotho,Southern
+8,9,2009,0.009,LS,Lesotho,Southern
+8,9,2010,0.01,LS,Lesotho,Southern
+8,9,2011,0.01,LS,Lesotho,Southern
+8,9,2012,0.01,LS,Lesotho,Southern
+8,9,2013,0.009,LS,Lesotho,Southern
+8,9,2014,0.008,LS,Lesotho,Southern
+8,9,2015,0.01,LS,Lesotho,Southern
+8,9,2016,0.009,LS,Lesotho,Southern
+8,9,2017,0.01,LS,Lesotho,Southern

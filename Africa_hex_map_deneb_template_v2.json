@@ -1,0 +1,934 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "usermeta": {
+    "deneb": {
+      "build": "1.6.2.1",
+      "metaVersion": 1,
+      "provider": "vegaLite",
+      "providerVersion": "5.16.3"
+    },
+    "interactivity": {
+      "tooltip": true,
+      "contextMenu": true,
+      "selection": true,
+      "selectionMode": "simple",
+      "highlight": false,
+      "dataPointLimit": 50
+    },
+    "information": {
+      "name": "Africa hex map with sparklines v2",
+      "description": "54 African countries as a honeycomb: fill = latest share, outline = region, sparkline with area, peak dot and change since first year; data-driven title; click a hexagon to cross-filter. Fields in order: Column, Row, Year, Total, Abbreviation, Country, Region (all Don't summarize).",
+      "author": "",
+      "uuid": "3c7d1a52-9e4b-4f21-8b6a-71d0e5c2f9a4",
+      "generated": "2026-11-29T00:00:00.000Z"
+    },
+    "dataset": [
+      {
+        "key": "__0__",
+        "name": "Column",
+        "description": "",
+        "type": "numeric",
+        "kind": "column"
+      },
+      {
+        "key": "__1__",
+        "name": "Row",
+        "description": "",
+        "type": "numeric",
+        "kind": "column"
+      },
+      {
+        "key": "__2__",
+        "name": "Year",
+        "description": "",
+        "type": "numeric",
+        "kind": "column"
+      },
+      {
+        "key": "__3__",
+        "name": "Total",
+        "description": "",
+        "type": "numeric",
+        "kind": "column"
+      },
+      {
+        "key": "__4__",
+        "name": "Abbreviation",
+        "description": "",
+        "type": "text",
+        "kind": "column"
+      },
+      {
+        "key": "__5__",
+        "name": "Country",
+        "description": "",
+        "type": "text",
+        "kind": "column"
+      },
+      {
+        "key": "__6__",
+        "name": "Region",
+        "description": "",
+        "type": "text",
+        "kind": "column"
+      }
+    ]
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "text": {
+      "font": "Segoe UI"
+    },
+    "legend": {
+      "titleFont": "Segoe UI",
+      "labelFont": "Segoe UI",
+      "titleColor": "#3A1E0C",
+      "labelColor": "#3A1E0C",
+      "titleFontSize": 11,
+      "labelFontSize": 10
+    }
+  },
+  "data": {
+    "name": "dataset"
+  },
+  "width": 1176,
+  "height": 811,
+  "padding": 12,
+  "background": "#F3E3C3",
+  "transform": [
+    {
+      "joinaggregate": [
+        {
+          "op": "min",
+          "field": "__3__",
+          "as": "tMin"
+        },
+        {
+          "op": "max",
+          "field": "__3__",
+          "as": "tMax"
+        },
+        {
+          "op": "min",
+          "field": "__2__",
+          "as": "yMin"
+        },
+        {
+          "op": "max",
+          "field": "__2__",
+          "as": "yMax"
+        }
+      ]
+    },
+    {
+      "calculate": "datum['__2__'] == datum.yMax",
+      "as": "isLast"
+    },
+    {
+      "calculate": "datum['__2__'] == datum.yMin ? datum['__3__'] : null",
+      "as": "v0"
+    },
+    {
+      "calculate": "datum['__2__'] == datum.yMax ? datum['__3__'] : null",
+      "as": "v1"
+    },
+    {
+      "calculate": "datum['__selected__'] == 'off' ? 1 : 0",
+      "as": "selOff"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "max",
+          "field": "v0",
+          "as": "first"
+        },
+        {
+          "op": "max",
+          "field": "v1",
+          "as": "latest"
+        },
+        {
+          "op": "max",
+          "field": "__3__",
+          "as": "peakVal"
+        },
+        {
+          "op": "min",
+          "field": "selOff",
+          "as": "dim"
+        }
+      ],
+      "groupby": [
+        "__4__"
+      ]
+    },
+    {
+      "calculate": "datum['__3__'] == datum.peakVal ? datum['__2__'] : null",
+      "as": "pk"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "max",
+          "field": "pk",
+          "as": "peakYear"
+        }
+      ],
+      "groupby": [
+        "__4__"
+      ]
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "min",
+          "field": "latest",
+          "as": "lMin"
+        },
+        {
+          "op": "max",
+          "field": "latest",
+          "as": "lMax"
+        }
+      ]
+    },
+    {
+      "calculate": "(datum.latest - datum.lMin) / (datum.lMax - datum.lMin)",
+      "as": "latestNorm"
+    },
+    {
+      "calculate": "(datum.latest - datum.first) * 100",
+      "as": "changePP"
+    },
+    {
+      "calculate": "(datum.changePP >= 0 ? '▲ +' : '▼ −') + format(abs(datum.changePP), '.1f') + ' pp'",
+      "as": "deltaLabel"
+    },
+    {
+      "calculate": "datum['__0__']",
+      "as": "cx"
+    },
+    {
+      "calculate": "datum['__1__']",
+      "as": "cy"
+    },
+    {
+      "calculate": "datum['__0__'] - 0.29 + 0.58 * (datum['__2__'] - datum.yMin) / (datum.yMax - datum.yMin)",
+      "as": "sx"
+    },
+    {
+      "calculate": "datum['__1__'] + 0.09",
+      "as": "sBase"
+    },
+    {
+      "calculate": "datum.sBase - 0.33 * (datum['__3__'] - datum.tMin) / (datum.tMax - datum.tMin)",
+      "as": "sy"
+    }
+  ],
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "datum.isLast"
+        },
+        {
+          "aggregate": [
+            {
+              "op": "count",
+              "as": "n"
+            }
+          ],
+          "groupby": [
+            "__0__",
+            "__1__",
+            "__4__",
+            "__5__",
+            "__6__",
+            "cx",
+            "cy",
+            "first",
+            "latest",
+            "latestNorm",
+            "peakYear",
+            "peakVal",
+            "changePP",
+            "dim"
+          ]
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "shape": "M0,-1L0.866,-0.5L0.866,0.5L0,1L-0.866,0.5L-0.866,-0.5Z",
+        "size": 7569,
+        "filled": true,
+        "strokeWidth": 2.2,
+        "cursor": "pointer"
+      },
+      "encoding": {
+        "x": {
+          "field": "cx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -0.6,
+              14.1
+            ]
+          },
+          "axis": null
+        },
+        "y": {
+          "field": "cy",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -2,
+              9.7
+            ],
+            "reverse": true
+          },
+          "axis": null
+        },
+        "color": {
+          "field": "latest",
+          "type": "quantitative",
+          "scale": {
+            "range": [
+              "#F2C14E",
+              "#E08A2E",
+              "#C1502E",
+              "#8A2F1C",
+              "#4A2412"
+            ]
+          },
+          "legend": {
+            "title": "2017 share",
+            "orient": "none",
+            "legendX": 8,
+            "legendY": 753,
+            "direction": "horizontal",
+            "gradientLength": 210,
+            "gradientThickness": 10,
+            "format": ".0%",
+            "tickCount": 4
+          }
+        },
+        "stroke": {
+          "field": "__6__",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "North",
+              "West",
+              "Central",
+              "East",
+              "Southern"
+            ],
+            "range": [
+              "#1F5F99",
+              "#2F7D3A",
+              "#6A3FA0",
+              "#1B1B1B",
+              "#C2185B"
+            ]
+          },
+          "legend": {
+            "title": "Region (outline)",
+            "orient": "none",
+            "legendX": 8,
+            "legendY": 606,
+            "symbolType": "M0,-1L0.866,-0.5L0.866,0.5L0,1L-0.866,0.5L-0.866,-0.5Z",
+            "symbolSize": 170,
+            "symbolFillColor": "#F3E3C3",
+            "symbolStrokeWidth": 2.2
+          }
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.dim == 1",
+            "value": 0.22
+          },
+          "value": 1
+        },
+        "tooltip": [
+          {
+            "field": "__5__",
+            "title": "Country"
+          },
+          {
+            "field": "__6__",
+            "title": "Region"
+          },
+          {
+            "field": "first",
+            "title": "2002",
+            "format": ".1%"
+          },
+          {
+            "field": "latest",
+            "title": "2017",
+            "format": ".1%"
+          },
+          {
+            "field": "peakYear",
+            "title": "Peak year",
+            "format": "d"
+          },
+          {
+            "field": "peakVal",
+            "title": "Peak value",
+            "format": ".1%"
+          },
+          {
+            "field": "changePP",
+            "title": "Change since 2002 (pp)",
+            "format": "+.1f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "area",
+        "interpolate": "monotone",
+        "opacity": 0.2
+      },
+      "encoding": {
+        "x": {
+          "field": "sx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -0.6,
+              14.1
+            ]
+          },
+          "axis": null
+        },
+        "y": {
+          "field": "sy",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -2,
+              9.7
+            ],
+            "reverse": true
+          },
+          "axis": null
+        },
+        "y2": {
+          "field": "sBase"
+        },
+        "detail": {
+          "field": "__4__"
+        },
+        "order": {
+          "field": "__2__",
+          "type": "quantitative"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.latestNorm > 0.45",
+            "value": "#FFF3DC"
+          },
+          "value": "#3A1E0C"
+        },
+        "fillOpacity": {
+          "condition": {
+            "test": "datum.dim == 1",
+            "value": 0.05
+          },
+          "value": 0.2
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 1.4,
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "x": {
+          "field": "sx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -0.6,
+              14.1
+            ]
+          },
+          "axis": null
+        },
+        "y": {
+          "field": "sy",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -2,
+              9.7
+            ],
+            "reverse": true
+          },
+          "axis": null
+        },
+        "detail": {
+          "field": "__4__"
+        },
+        "order": {
+          "field": "__2__",
+          "type": "quantitative"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.latestNorm > 0.45",
+            "value": "#FFF3DC"
+          },
+          "value": "#3A1E0C"
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.dim == 1",
+            "value": 0.22
+          },
+          "value": 1
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.pk != null && datum.pk == datum.peakYear"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "size": 22
+      },
+      "encoding": {
+        "x": {
+          "field": "sx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -0.6,
+              14.1
+            ]
+          },
+          "axis": null
+        },
+        "y": {
+          "field": "sy",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -2,
+              9.7
+            ],
+            "reverse": true
+          },
+          "axis": null
+        },
+        "color": {
+          "condition": {
+            "test": "datum.latestNorm > 0.45",
+            "value": "#FFF3DC"
+          },
+          "value": "#3A1E0C"
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.dim == 1",
+            "value": 0.1
+          },
+          "value": 0.45
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.isLast"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "size": 18
+      },
+      "encoding": {
+        "x": {
+          "field": "sx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -0.6,
+              14.1
+            ]
+          },
+          "axis": null
+        },
+        "y": {
+          "field": "sy",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -2,
+              9.7
+            ],
+            "reverse": true
+          },
+          "axis": null
+        },
+        "color": {
+          "condition": {
+            "test": "datum.latestNorm > 0.45",
+            "value": "#FFF3DC"
+          },
+          "value": "#3A1E0C"
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.dim == 1",
+            "value": 0.22
+          },
+          "value": 1
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.isLast"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "middle",
+        "dy": -27,
+        "fontSize": 11,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "cx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -0.6,
+              14.1
+            ]
+          },
+          "axis": null
+        },
+        "y": {
+          "field": "cy",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -2,
+              9.7
+            ],
+            "reverse": true
+          },
+          "axis": null
+        },
+        "text": {
+          "field": "__4__"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.latestNorm > 0.45",
+            "value": "#FFF3DC"
+          },
+          "value": "#3A1E0C"
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.dim == 1",
+            "value": 0.22
+          },
+          "value": 1
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.isLast"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "middle",
+        "dy": 16,
+        "fontSize": 11,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "cx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -0.6,
+              14.1
+            ]
+          },
+          "axis": null
+        },
+        "y": {
+          "field": "cy",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -2,
+              9.7
+            ],
+            "reverse": true
+          },
+          "axis": null
+        },
+        "text": {
+          "field": "latest",
+          "format": ".1%"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.latestNorm > 0.45",
+            "value": "#FFF3DC"
+          },
+          "value": "#3A1E0C"
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.dim == 1",
+            "value": 0.22
+          },
+          "value": 1
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.isLast"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "middle",
+        "dy": 29,
+        "fontSize": 8.5,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "cx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -0.6,
+              14.1
+            ]
+          },
+          "axis": null
+        },
+        "y": {
+          "field": "cy",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -2,
+              9.7
+            ],
+            "reverse": true
+          },
+          "axis": null
+        },
+        "text": {
+          "field": "deltaLabel"
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.dim == 1",
+            "value": 0.22
+          },
+          "value": 1
+        },
+        "color": {
+          "condition": [
+            {
+              "test": "datum.changePP >= 0 && datum.latestNorm > 0.45",
+              "value": "#D4F7AE"
+            },
+            {
+              "test": "datum.changePP >= 0",
+              "value": "#0F4010"
+            },
+            {
+              "test": "datum.latestNorm > 0.45",
+              "value": "#FFCDB8"
+            }
+          ],
+          "value": "#5E1606"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.isLast"
+        },
+        {
+          "calculate": "abs(datum.changePP)",
+          "as": "absChg"
+        },
+        {
+          "joinaggregate": [
+            {
+              "op": "max",
+              "field": "absChg",
+              "as": "maxAbs"
+            }
+          ]
+        },
+        {
+          "filter": "datum.absChg == datum.maxAbs"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "shape": "M0,-1L0.866,-0.5L0.866,0.5L0,1L-0.866,0.5L-0.866,-0.5Z",
+        "size": 10201,
+        "filled": false,
+        "stroke": "#1B1B1B",
+        "strokeWidth": 2,
+        "strokeDash": [
+          4,
+          3
+        ]
+      },
+      "encoding": {
+        "x": {
+          "field": "cx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -0.6,
+              14.1
+            ]
+          },
+          "axis": null
+        },
+        "y": {
+          "field": "cy",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -2,
+              9.7
+            ],
+            "reverse": true
+          },
+          "axis": null
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.isLast"
+        },
+        {
+          "calculate": "datum.changePP < 0 ? 1 : 0",
+          "as": "fell"
+        },
+        {
+          "calculate": "abs(datum.changePP)",
+          "as": "absChg"
+        },
+        {
+          "joinaggregate": [
+            {
+              "op": "sum",
+              "field": "fell",
+              "as": "nFell"
+            },
+            {
+              "op": "count",
+              "as": "nAll"
+            },
+            {
+              "op": "max",
+              "field": "absChg",
+              "as": "maxAbs"
+            }
+          ]
+        },
+        {
+          "filter": "datum.absChg == datum.maxAbs"
+        },
+        {
+          "window": [
+            {
+              "op": "row_number",
+              "as": "rn"
+            }
+          ]
+        },
+        {
+          "filter": "datum.rn == 1"
+        },
+        {
+          "calculate": "datum.nFell * 2 >= datum.nAll ? 'Share fell in ' + datum.nFell + ' of ' + datum.nAll + ' African countries between ' + datum.yMin + ' and ' + datum.yMax : 'Share rose in ' + (datum.nAll - datum.nFell) + ' of ' + datum.nAll + ' African countries between ' + datum.yMin + ' and ' + datum.yMax",
+          "as": "titleText"
+        },
+        {
+          "calculate": "'Biggest mover: ' + datum['__5__'] + ' (' + datum.deltaLabel + ', ' + format(datum.first, '.1%') + ' → ' + format(datum.latest, '.1%') + '), circled on the map.  Sparklines show ' + datum.yMin + '–' + datum.yMax + '; faint dot = peak year. Dummy data.'",
+          "as": "subText"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "fontSize": 22,
+            "fontWeight": "bold",
+            "color": "#3A1E0C",
+            "x": 0,
+            "y": 0
+          },
+          "encoding": {
+            "text": {
+              "field": "titleText"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "fontSize": 12.5,
+            "color": "#6B3A1E",
+            "x": 0,
+            "y": 32
+          },
+          "encoding": {
+            "text": {
+              "field": "subText"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
